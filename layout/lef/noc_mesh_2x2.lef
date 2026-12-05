@@ -1,0 +1,323 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+# Technology: SkyWater 130nm (1 DBU = 1 nm)
+
+MACRO noc_mesh_2x2
+  CLASS BLOCK ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 618.000 BY 618.000 ;
+  SYMMETRY X Y R90 ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 78.166 19.000 81.166 24.000 ;
+    END
+  END clk
+  PIN rst_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 135.500 19.000 138.500 24.000 ;
+    END
+  END rst_n
+  PIN pe00_tx_valid
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 192.833 19.000 195.833 24.000 ;
+    END
+  END pe00_tx_valid
+  PIN pe00_tx_vc
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 250.166 19.000 253.166 24.000 ;
+    END
+  END pe00_tx_vc
+  PIN pe00_tx_data
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 307.500 19.000 310.500 24.000 ;
+    END
+  END pe00_tx_data
+  PIN pe00_tx_credit
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 364.833 19.000 367.833 24.000 ;
+    END
+  END pe00_tx_credit
+  PIN pe00_rx_valid
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 422.166 19.000 425.166 24.000 ;
+    END
+  END pe00_rx_valid
+  PIN pe00_rx_vc
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 479.500 19.000 482.500 24.000 ;
+    END
+  END pe00_rx_vc
+  PIN pe00_rx_data
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 536.833 19.000 539.833 24.000 ;
+    END
+  END pe00_rx_data
+  PIN pe00_rx_credit
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 78.166 594.000 81.166 599.000 ;
+    END
+  END pe00_rx_credit
+  PIN pe10_tx_valid
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 135.500 594.000 138.500 599.000 ;
+    END
+  END pe10_tx_valid
+  PIN pe10_tx_vc
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 192.833 594.000 195.833 599.000 ;
+    END
+  END pe10_tx_vc
+  PIN pe10_tx_data
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 250.166 594.000 253.166 599.000 ;
+    END
+  END pe10_tx_data
+  PIN pe10_tx_credit
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 307.500 594.000 310.500 599.000 ;
+    END
+  END pe10_tx_credit
+  PIN pe10_rx_valid
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 364.833 594.000 367.833 599.000 ;
+    END
+  END pe10_rx_valid
+  PIN pe10_rx_vc
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 422.166 594.000 425.166 599.000 ;
+    END
+  END pe10_rx_vc
+  PIN pe10_rx_data
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 479.500 594.000 482.500 599.000 ;
+    END
+  END pe10_rx_data
+  PIN pe10_rx_credit
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 536.833 594.000 539.833 599.000 ;
+    END
+  END pe10_rx_credit
+  PIN pe01_tx_valid
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 78.166 24.000 81.166 ;
+    END
+  END pe01_tx_valid
+  PIN pe01_tx_vc
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 135.500 24.000 138.500 ;
+    END
+  END pe01_tx_vc
+  PIN pe01_tx_data
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 192.833 24.000 195.833 ;
+    END
+  END pe01_tx_data
+  PIN pe01_tx_credit
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 250.166 24.000 253.166 ;
+    END
+  END pe01_tx_credit
+  PIN pe01_rx_valid
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 307.500 24.000 310.500 ;
+    END
+  END pe01_rx_valid
+  PIN pe01_rx_vc
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 364.833 24.000 367.833 ;
+    END
+  END pe01_rx_vc
+  PIN pe01_rx_data
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 422.166 24.000 425.166 ;
+    END
+  END pe01_rx_data
+  PIN pe01_rx_credit
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 479.500 24.000 482.500 ;
+    END
+  END pe01_rx_credit
+  PIN pe11_tx_valid
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 19.000 536.833 24.000 539.833 ;
+    END
+  END pe11_tx_valid
+  PIN pe11_tx_vc
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 78.166 599.000 81.166 ;
+    END
+  END pe11_tx_vc
+  PIN pe11_tx_data
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 135.500 599.000 138.500 ;
+    END
+  END pe11_tx_data
+  PIN pe11_tx_credit
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 192.833 599.000 195.833 ;
+    END
+  END pe11_tx_credit
+  PIN pe11_rx_valid
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 250.166 599.000 253.166 ;
+    END
+  END pe11_rx_valid
+  PIN pe11_rx_vc
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 307.500 599.000 310.500 ;
+    END
+  END pe11_rx_vc
+  PIN pe11_rx_data
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 364.833 599.000 367.833 ;
+    END
+  END pe11_rx_data
+  PIN pe11_rx_credit
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 422.166 599.000 425.166 ;
+    END
+  END pe11_rx_credit
+  PIN NC_PAD_34
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 479.500 599.000 482.500 ;
+    END
+  END NC_PAD_34
+  PIN NC_PAD_35
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+      RECT 594.000 536.833 599.000 539.833 ;
+    END
+  END NC_PAD_35
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met5 ;
+      RECT 26.000 26.000 592.000 31.000 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met5 ;
+      RECT 26.000 34.000 592.000 39.000 ;
+    END
+  END VSS
+  OBS
+    LAYER met4 ;
+      RECT 26.000 26.000 592.000 592.000 ;
+    LAYER met5 ;
+      RECT 26.000 26.000 592.000 592.000 ;
+  END
+END noc_mesh_2x2
+
+END LIBRARY

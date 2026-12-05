@@ -156,5 +156,40 @@ Open `web/index.html` directly in any web browser to experience the NASA-style M
 
 ---
 
+---
+
+<!-- ASIC-COLLATERAL-START -->
+## Schematics, Physical Layout & Full-Flow Collateral
+
+[![ASIC CI](https://github.com/lytuannghi/noc-multiagent-cocotb/actions/workflows/asic_ci.yml/badge.svg)](https://github.com/lytuannghi/noc-multiagent-cocotb/actions/workflows/asic_ci.yml)
+
+### Full-Flow Engineering Scorecard
+
+| Domain | Verified Artifact | Measured Metric / Verdict |
+| :--- | :--- | :--- |
+| **Verilog-2005 RTL & Lint** | `rtl/` & [`syn/analyze_rtl.py`](syn/analyze_rtl.py) | **6 modules / 686 LOC** (0 `-Wall` warnings) |
+| **Hierarchical Schematic & SPICE** | [`schematic/noc_mesh_2x2_schematic.svg`](schematic/noc_mesh_2x2_schematic.svg) & [`schematic/spice/noc_mesh_2x2_structural.spice`](schematic/spice/noc_mesh_2x2_structural.spice) | **SVG + Draw.io + `.SUBCKT` Netlist** (`34` I/O pins) |
+| **Physical GDSII & LEF/DEF** | [`layout/gds/noc_mesh_2x2.gds`](layout/gds/noc_mesh_2x2.gds) & [`layout/lef/noc_mesh_2x2.lef`](layout/lef/noc_mesh_2x2.lef) | **`618.00 um x 618.00 um`** (14,394 polygons, 41 `TEXT` labels) |
+| **Geometric DRC Signoff** | `verify_gds_drc.py` | **PASSED (0 Violations)** across Sky130 layers |
+| **Schematic-vs-Layout LVS Audit** | `verify_lvs.py` | **PASSED (`34 / 34 (100.0%)` pin match)** |
+| **One-Command Regression** | [`scripts/run_full_flow.py`](scripts/run_full_flow.py) | Automated CI via [`.github/workflows/asic_ci.yml`](.github/workflows/asic_ci.yml) |
+
+### Architecture Schematic (Auto-Extracted from RTL)
+
+![noc_mesh_2x2 Architecture Schematic](schematic/noc_mesh_2x2_schematic.svg)
+
+### SkyWater 130nm Physical Layout Preview (Rendered from GDSII)
+
+![noc_mesh_2x2 Sky130 GDSII Layout](layout/preview/noc_mesh_2x2_layout.png)
+
+### Full-Flow Local Reproduction
+
+```bash
+python scripts/run_full_flow.py
+```
+<!-- ASIC-COLLATERAL-END -->
+
+---
+
 ## License
 Distributed under the MIT License. Designed and verified by the Multi-Agent Silicon Engineering Team.

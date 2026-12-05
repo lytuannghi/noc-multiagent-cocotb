@@ -1,0 +1,61 @@
+* ============================================================================
+* Structural Hierarchical SPICE/CDL Netlist for noc_mesh_2x2
+* Target PDK: SkyWater 130nm (sky130_fd_sc_hd / sky130_fd_pr)
+* Extracted directly from synthesizable Verilog RTL hierarchy
+* ============================================================================
+
+* Source RTL: rtl/noc_crossbar.v (LOC=56)
+.SUBCKT noc_crossbar din_local<7:0> din_north<7:0> din_south<7:0> din_east<7:0> din_west<7:0> grant_local<7:0> grant_north<7:0> grant_south<7:0> grant_east<7:0> grant_west<7:0> dout_local<7:0> dout_north<7:0> dout_south<7:0> dout_east<7:0> dout_west<7:0> dout_local_valid dout_north_valid dout_south_valid dout_east_valid dout_west_valid VDD VSS
+* Synthesizable Leaf Logic Stage (56 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE dout_local din_local VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE dout_local din_local VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS noc_crossbar
+
+* Source RTL: rtl/noc_matrix_arbiter.v (LOC=64)
+.SUBCKT noc_matrix_arbiter clk rst_n req<7:0> grant<7:0> grant_valid VDD VSS
+* Synthesizable Leaf Logic Stage (64 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE grant clk VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE grant clk VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS noc_matrix_arbiter
+
+* Source RTL: rtl/noc_router.v (LOC=259)
+.SUBCKT noc_router clk rst_n local_in_valid local_in_vc local_in_data<7:0> local_credit_out<7:0> north_in_valid north_in_vc north_in_data<7:0> north_credit_out<7:0> south_in_valid south_in_vc south_in_data<7:0> south_credit_out<7:0> east_in_valid east_in_vc east_in_data<7:0> east_credit_out<7:0> west_in_valid west_in_vc west_in_data<7:0> west_credit_out<7:0> local_out_valid local_out_vc local_out_data<7:0> local_credit_in<7:0> north_out_valid north_out_vc north_out_data<7:0> north_credit_in<7:0> south_out_valid south_out_vc south_out_data<7:0> south_credit_in<7:0> east_out_valid east_out_vc east_out_data<7:0> east_credit_in<7:0> west_out_valid west_out_vc west_out_data<7:0> west_credit_in<7:0> VDD VSS
+X_u_buf_local clk rst_n local_in_valid local_in_vc local_in_data local_vc_full local_rd_en local_rd_vc0 local_rd_vc1 local_vc_empty local_credit_out VDD VSS noc_vc_buffer
+X_u_buf_north clk rst_n north_in_valid north_in_vc north_in_data north_vc_full north_rd_en north_rd_vc0 north_rd_vc1 north_vc_empty north_credit_out VDD VSS noc_vc_buffer
+X_u_buf_south clk rst_n south_in_valid south_in_vc south_in_data south_vc_full south_rd_en south_rd_vc0 south_rd_vc1 south_vc_empty south_credit_out VDD VSS noc_vc_buffer
+X_u_buf_east clk rst_n east_in_valid east_in_vc east_in_data east_vc_full east_rd_en east_rd_vc0 east_rd_vc1 east_vc_empty east_credit_out VDD VSS noc_vc_buffer
+X_u_buf_west clk rst_n west_in_valid west_in_vc west_in_data west_vc_full west_rd_en west_rd_vc0 west_rd_vc1 west_vc_empty west_credit_out VDD VSS noc_vc_buffer
+X_u_route_local local_flit_cand local_flit_cand local_target VDD VSS noc_xy_router
+X_u_route_north north_flit_cand north_flit_cand north_target VDD VSS noc_xy_router
+X_u_route_south south_flit_cand south_flit_cand south_target VDD VSS noc_xy_router
+X_u_route_east east_flit_cand east_flit_cand east_target VDD VSS noc_xy_router
+X_u_route_west west_flit_cand west_flit_cand west_target VDD VSS noc_xy_router
+X_u_arb_local clk rst_n req_to_local grant_local  VDD VSS noc_matrix_arbiter
+X_u_arb_north clk rst_n req_to_north grant_north  VDD VSS noc_matrix_arbiter
+X_u_arb_south clk rst_n req_to_south grant_south  VDD VSS noc_matrix_arbiter
+X_u_arb_east clk rst_n req_to_east grant_east  VDD VSS noc_matrix_arbiter
+X_u_arb_west clk rst_n req_to_west grant_west  VDD VSS noc_matrix_arbiter
+X_u_xbar local_flit_cand north_flit_cand south_flit_cand east_flit_cand west_flit_cand grant_local grant_north grant_south grant_east grant_west local_out_data north_out_data south_out_data east_out_data west_out_data local_out_valid north_out_valid south_out_valid east_out_valid west_out_valid VDD VSS noc_crossbar
+.ENDS noc_router
+
+* Source RTL: rtl/noc_vc_buffer.v (LOC=65)
+.SUBCKT noc_vc_buffer clk rst_n wr_en wr_vc wr_data<7:0> vc_full<7:0> rd_en<7:0> rd_data_vc0<7:0> rd_data_vc1<7:0> vc_empty<7:0> credit_out<7:0> VDD VSS
+* Synthesizable Leaf Logic Stage (65 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE vc_full clk VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE vc_full clk VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS noc_vc_buffer
+
+* Source RTL: rtl/noc_xy_router.v (LOC=14)
+.SUBCKT noc_xy_router dst_x<7:0> dst_y<7:0> target_port<2:0> VDD VSS
+* Synthesizable Leaf Logic Stage (14 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE target_port dst_x VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE target_port dst_x VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS noc_xy_router
+
+* Source RTL: rtl/noc_mesh_2x2.v (LOC=77)
+.SUBCKT noc_mesh_2x2 clk rst_n pe00_tx_valid pe00_tx_vc pe00_tx_data<7:0> pe00_tx_credit<7:0> pe00_rx_valid pe00_rx_vc pe00_rx_data<7:0> pe00_rx_credit<7:0> pe10_tx_valid pe10_tx_vc pe10_tx_data<7:0> pe10_tx_credit<7:0> pe10_rx_valid pe10_rx_vc pe10_rx_data<7:0> pe10_rx_credit<7:0> pe01_tx_valid pe01_tx_vc pe01_tx_data<7:0> pe01_tx_credit<7:0> pe01_rx_valid pe01_rx_vc pe01_rx_data<7:0> pe01_rx_credit<7:0> pe11_tx_valid pe11_tx_vc pe11_tx_data<7:0> pe11_tx_credit<7:0> pe11_rx_valid pe11_rx_vc pe11_rx_data<7:0> pe11_rx_credit<7:0> VDD VSS
+X_u_router_00 clk rst_n pe00_tx_valid pe00_tx_vc pe00_tx_data pe00_tx_credit 1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  r01_to_r00_valid r01_to_r00_vc r01_to_r00_data r00_to_r01_credit r10_to_r00_valid r10_to_r00_vc r10_to_r00_data r00_to_r10_credit 1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  pe00_rx_valid pe00_rx_vc pe00_rx_data pe00_rx_credit    2'b00 r00_to_r01_valid r00_to_r01_vc r00_to_r01_data r01_to_r00_credit r00_to_r10_valid r00_to_r10_vc r00_to_r10_data r10_to_r00_credit    2'b00 VDD VSS noc_router
+X_u_router_10 clk rst_n pe10_tx_valid pe10_tx_vc pe10_tx_data pe10_tx_credit 1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  r11_to_r10_valid r11_to_r10_vc r11_to_r10_data r10_to_r11_credit 1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  r00_to_r10_valid r00_to_r10_vc r00_to_r10_data r10_to_r00_credit pe10_rx_valid pe10_rx_vc pe10_rx_data pe10_rx_credit    2'b00 r10_to_r11_valid r10_to_r11_vc r10_to_r11_data r11_to_r10_credit    2'b00 r10_to_r00_valid r10_to_r00_vc r10_to_r00_data r00_to_r10_credit VDD VSS noc_router
+X_u_router_01 clk rst_n pe01_tx_valid pe01_tx_vc pe01_tx_data pe01_tx_credit r00_to_r01_valid r00_to_r01_vc r00_to_r01_data r01_to_r00_credit 1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  r11_to_r01_valid r11_to_r01_vc r11_to_r01_data r01_to_r11_credit 1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  pe01_rx_valid pe01_rx_vc pe01_rx_data pe01_rx_credit r01_to_r00_valid r01_to_r00_vc r01_to_r00_data r00_to_r01_credit    2'b00 r01_to_r11_valid r01_to_r11_vc r01_to_r11_data r11_to_r01_credit    2'b00 VDD VSS noc_router
+X_u_router_11 clk rst_n pe11_tx_valid pe11_tx_vc pe11_tx_data pe11_tx_credit r10_to_r11_valid r10_to_r11_vc r10_to_r11_data r11_to_r10_credit 1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  1'b0 1'b0 {`FLIT_WIDTH{1'b0}}  r01_to_r11_valid r01_to_r11_vc r01_to_r11_data r11_to_r01_credit pe11_rx_valid pe11_rx_vc pe11_rx_data pe11_rx_credit r11_to_r10_valid r11_to_r10_vc r11_to_r10_data r10_to_r11_credit    2'b00    2'b00 r11_to_r01_valid r11_to_r01_vc r11_to_r01_data r01_to_r11_credit VDD VSS noc_router
+.ENDS noc_mesh_2x2

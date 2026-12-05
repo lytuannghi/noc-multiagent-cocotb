@@ -1,0 +1,24 @@
+====================================================================================
+STRUCTURAL SCHEMATIC-VS-LAYOUT CROSS-CHECK (PRE-EXTRACTION LVS AUDIT)
+====================================================================================
+Top Design          : noc_mesh_2x2 (GDS Cell: noc_mesh_2x2)
+Process Node        : SkyWater 130nm (DB Unit: 1 nm)
+Schematic Netlist   : schematic\spice\noc_mesh_2x2_structural.spice (6 .SUBCKTs)
+Layout Stream       : layout\gds\noc_mesh_2x2.gds
+------------------------------------------------------------------------------------
+PIN & PORT CONSISTENCY:
+  Schematic Signal Pins : 34
+  GDSII Labeled Pins    : 34 (Physical Bond Pads: 36)
+  Exact Name Matches    : 34 / 34 (100.0%)
+  Unmatched Pins        : None (100% Matched)
+
+HIERARCHICAL MACRO & PDN TOPOLOGY:
+  Schematic Subcircuits : 4 (['u_router_00', 'u_router_01', 'u_router_10', 'u_router_11']...)
+  GDS Macro Regions     : 5 (['CLK_HTREE_SPINE', 'u_router_00', 'u_router_01', 'u_router_10', 'u_router_11'])
+  Matched Macro Names   : 4 / 4
+  GDS NWELL Polygons    : 96
+  PDN Power Mesh Layers : M1=192, M2=42, M4=15, M5=5 (VDD/VSS CONTINUOUS)
+------------------------------------------------------------------------------------
+STRUCTURAL LVS AUDIT VERDICT : PASSED - TOPOLOGY & PINS MATCH
+Note: Full transistor-level SPICE extraction & Netgen LVS signoff require Magic/PDK.
+====================================================================================

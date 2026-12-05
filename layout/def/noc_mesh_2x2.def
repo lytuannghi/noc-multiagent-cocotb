@@ -1,0 +1,132 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN noc_mesh_2x2 ;
+TECHNOLOGY SkyWater_130nm ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 618000 618000 ) ;
+
+COMPONENTS 4 ;
+  - u_router_00 noc_router + FIXED ( 51000 51000 ) N ;
+  - u_router_10 noc_router + FIXED ( 315000 51000 ) N ;
+  - u_router_01 noc_router + FIXED ( 51000 315000 ) N ;
+  - u_router_11 noc_router + FIXED ( 315000 315000 ) N ;
+END COMPONENTS
+
+PINS 36 ;
+  - clk + NET clk + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 79666 21500 ) N ;
+  - rst_n + NET rst_n + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 137000 21500 ) N ;
+  - pe00_tx_valid + NET pe00_tx_valid + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 194333 21500 ) N ;
+  - pe00_tx_vc + NET pe00_tx_vc + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 251666 21500 ) N ;
+  - pe00_tx_data + NET pe00_tx_data + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 309000 21500 ) N ;
+  - pe00_tx_credit + NET pe00_tx_credit + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 366333 21500 ) N ;
+  - pe00_rx_valid + NET pe00_rx_valid + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 423666 21500 ) N ;
+  - pe00_rx_vc + NET pe00_rx_vc + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 481000 21500 ) N ;
+  - pe00_rx_data + NET pe00_rx_data + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 538333 21500 ) N ;
+  - pe00_rx_credit + NET pe00_rx_credit + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 79666 596500 ) N ;
+  - pe10_tx_valid + NET pe10_tx_valid + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 137000 596500 ) N ;
+  - pe10_tx_vc + NET pe10_tx_vc + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 194333 596500 ) N ;
+  - pe10_tx_data + NET pe10_tx_data + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 251666 596500 ) N ;
+  - pe10_tx_credit + NET pe10_tx_credit + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 309000 596500 ) N ;
+  - pe10_rx_valid + NET pe10_rx_valid + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 366333 596500 ) N ;
+  - pe10_rx_vc + NET pe10_rx_vc + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 423666 596500 ) N ;
+  - pe10_rx_data + NET pe10_rx_data + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 481000 596500 ) N ;
+  - pe10_rx_credit + NET pe10_rx_credit + DIRECTION INPUT + USE SIGNAL
+    + LAYER met2 ( -1500 -2500 ) ( 1500 2500 )
+    + FIXED ( 538333 596500 ) N ;
+  - pe01_tx_valid + NET pe01_tx_valid + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 79666 ) N ;
+  - pe01_tx_vc + NET pe01_tx_vc + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 137000 ) N ;
+  - pe01_tx_data + NET pe01_tx_data + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 194333 ) N ;
+  - pe01_tx_credit + NET pe01_tx_credit + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 251666 ) N ;
+  - pe01_rx_valid + NET pe01_rx_valid + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 309000 ) N ;
+  - pe01_rx_vc + NET pe01_rx_vc + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 366333 ) N ;
+  - pe01_rx_data + NET pe01_rx_data + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 423666 ) N ;
+  - pe01_rx_credit + NET pe01_rx_credit + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 481000 ) N ;
+  - pe11_tx_valid + NET pe11_tx_valid + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 21500 538333 ) N ;
+  - pe11_tx_vc + NET pe11_tx_vc + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 79666 ) N ;
+  - pe11_tx_data + NET pe11_tx_data + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 137000 ) N ;
+  - pe11_tx_credit + NET pe11_tx_credit + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 194333 ) N ;
+  - pe11_rx_valid + NET pe11_rx_valid + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 251666 ) N ;
+  - pe11_rx_vc + NET pe11_rx_vc + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 309000 ) N ;
+  - pe11_rx_data + NET pe11_rx_data + DIRECTION OUTPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 366333 ) N ;
+  - pe11_rx_credit + NET pe11_rx_credit + DIRECTION INPUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 423666 ) N ;
+  - NC_PAD_34 + NET NC_PAD_34 + DIRECTION INOUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 481000 ) N ;
+  - NC_PAD_35 + NET NC_PAD_35 + DIRECTION INOUT + USE SIGNAL
+    + LAYER met3 ( -2500 -1500 ) ( 2500 1500 )
+    + FIXED ( 596500 538333 ) N ;
+END PINS
+
+SPECIALNETS 2 ;
+  - VDD + USE POWER + ROUTED met5 5000 ( 26000 28500 ) ( 592000 28500 ) ;
+  - VSS + USE GROUND + ROUTED met5 5000 ( 34000 36500 ) ( 584000 36500 ) ;
+END SPECIALNETS
+
+END DESIGN

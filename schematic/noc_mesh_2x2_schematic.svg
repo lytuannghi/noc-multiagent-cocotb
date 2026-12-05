@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 794" width="1320" height="794" style="background:#090d16; font-family:'Consolas','Courier New',monospace;">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#131c2e" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arr_CLK_RST" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arr_BUS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arr_IO_DATA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arr_STATUS_IRQ" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c084fc"/>
+    </marker>
+    <marker id="arr_NET" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1320" height="794" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1288" height="762" rx="10" fill="#0d1321" fill-opacity="0.92" stroke="#1e293b" stroke-width="2"/>
+  <rect x="28" y="26" width="1264" height="74" rx="6" fill="#111a2e" stroke="#25334d" stroke-width="1.5"/>
+  <text x="46" y="54" fill="#38bdf8" font-size="18" font-weight="bold">RTL SCHEMATIC: noc_mesh_2x2</text>
+  <text x="46" y="79" fill="#94a3b8" font-size="12">noc-multiagent-cocotb | Source: rtl/noc_mesh_2x2.v | Instances: 4 (4 total) | Ports: 18 in / 16 out | Params: Default Params</text>
+  <rect x="220" y="114" width="880" height="580" rx="8" fill="#0b101b" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="232" y="132" fill="#64748b" font-size="11" font-weight="bold">MODULE BOUNDARY: noc_mesh_2x2</text>
+  <path d="M 515 335 L 537 335 L 537 394 L 826 394" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="349" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="359" fill="#93c5fd" font-size="9" text-anchor="middle">8x (r00_to_r01_c..</text>
+  <path d="M 515 349 L 545 349 L 545 408 L 561 408" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="488" y="363" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="540" y="373" fill="#93c5fd" font-size="9" text-anchor="middle">8x (r00_to_r10_c..</text>
+  <path d="M 515 481 L 553 481 L 553 422 L 826 422" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="436" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="446" fill="#93c5fd" font-size="9" text-anchor="middle">8x (r01_to_r11_c..</text>
+  <path d="M 515 495 L 561 495 L 561 436 L 561 436" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="488" y="450" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="540" y="460" fill="#93c5fd" font-size="9" text-anchor="middle">8x (r10_to_r11_c..</text>
+  <rect x="34" y="148" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="198" y="163" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">clk</text>
+  <line x1="206" y1="159" x2="220" y2="159" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="220" cy="159" r="3.2" fill="#fbbf24"/>
+  <path d="M 220 159 L 238 159 L 238 333 L 297 333" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 238 159 L 238 451 L 297 451" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 551 138 L 551 392 L 562 392" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 816 138 L 816 392 L 827 392" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="34" y="178" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="198" y="193" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">rst_n</text>
+  <line x1="206" y1="189" x2="220" y2="189" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="220" cy="189" r="3.2" fill="#fbbf24"/>
+  <path d="M 220 189 L 246 189 L 246 347 L 297 347" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 189 L 246 189 L 246 465 L 297 465" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 189 L 240 189 L 240 142 L 546 142 L 546 406 L 562 406" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 189 L 240 189 L 240 142 L 811 142 L 811 406 L 827 406" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="34" y="208" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="198" y="223" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe00_tx_valid</text>
+  <line x1="206" y1="219" x2="220" y2="219" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="220" cy="219" r="3.2" fill="#c084fc"/>
+  <path d="M 220 219 L 254 219 L 254 361 L 297 361" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="34" y="237" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="252" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe00_tx_vc</text>
+  <line x1="206" y1="248" x2="220" y2="248" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="248" r="3.2" fill="#34d399"/>
+  <path d="M 220 248 L 262 248 L 262 375 L 297 375" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="267" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="282" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe00_tx_data[8]</text>
+  <line x1="206" y1="278" x2="220" y2="278" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="282" x2="216" y2="274" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="278" r="3.2" fill="#34d399"/>
+  <path d="M 220 278 L 270 278 L 270 333 L 297 333" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="297" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="312" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe00_rx_credit[8]</text>
+  <line x1="206" y1="308" x2="220" y2="308" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="312" x2="216" y2="304" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="308" r="3.2" fill="#34d399"/>
+  <path d="M 220 308 L 278 308 L 278 347 L 297 347" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="326" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="198" y="341" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe10_tx_valid</text>
+  <line x1="206" y1="337" x2="220" y2="337" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="220" cy="337" r="3.2" fill="#c084fc"/>
+  <path d="M 220 337 L 240 337 L 240 146 L 541 146 L 541 420 L 562 420" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="34" y="356" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="371" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe10_tx_vc</text>
+  <line x1="206" y1="367" x2="220" y2="367" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="367" r="3.2" fill="#34d399"/>
+  <path d="M 220 367 L 246 367 L 246 150 L 536 150 L 536 434 L 562 434" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="386" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="401" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe10_tx_data[8]</text>
+  <line x1="206" y1="397" x2="220" y2="397" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="401" x2="216" y2="393" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="397" r="3.2" fill="#34d399"/>
+  <path d="M 220 397 L 252 397 L 252 138 L 551 138 L 551 392 L 562 392" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="415" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="430" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe10_rx_credit[8]</text>
+  <line x1="206" y1="426" x2="220" y2="426" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="430" x2="216" y2="422" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="426" r="3.2" fill="#34d399"/>
+  <path d="M 220 426 L 258 426 L 258 142 L 546 142 L 546 406 L 562 406" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="445" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="198" y="460" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe01_tx_valid</text>
+  <line x1="206" y1="456" x2="220" y2="456" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="220" cy="456" r="3.2" fill="#c084fc"/>
+  <path d="M 220 456 L 234 456 L 234 146 L 806 146 L 806 420 L 827 420" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="34" y="475" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="490" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe01_tx_vc</text>
+  <line x1="206" y1="486" x2="220" y2="486" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="486" r="3.2" fill="#34d399"/>
+  <path d="M 220 486 L 240 486 L 240 150 L 801 150 L 801 434 L 827 434" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="504" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="519" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe01_tx_data[8]</text>
+  <line x1="206" y1="515" x2="220" y2="515" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="519" x2="216" y2="511" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="515" r="3.2" fill="#34d399"/>
+  <path d="M 220 515 L 246 515 L 246 138 L 816 138 L 816 392 L 827 392" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="534" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="549" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe01_rx_credit[8]</text>
+  <line x1="206" y1="545" x2="220" y2="545" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="549" x2="216" y2="541" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="545" r="3.2" fill="#34d399"/>
+  <path d="M 220 545 L 252 545 L 252 142 L 811 142 L 811 406 L 827 406" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="564" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="198" y="579" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe11_tx_valid</text>
+  <line x1="206" y1="575" x2="220" y2="575" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="220" cy="575" r="3.2" fill="#c084fc"/>
+  <path d="M 220 575 L 254 575 L 254 479 L 297 479" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="34" y="593" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="608" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe11_tx_vc</text>
+  <line x1="206" y1="604" x2="220" y2="604" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="604" r="3.2" fill="#34d399"/>
+  <path d="M 220 604 L 262 604 L 262 493 L 297 493" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="623" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="638" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe11_tx_data[8]</text>
+  <line x1="206" y1="634" x2="220" y2="634" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="638" x2="216" y2="630" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="634" r="3.2" fill="#34d399"/>
+  <path d="M 220 634 L 270 634 L 270 451 L 297 451" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="653" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="668" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pe11_rx_credit[8]</text>
+  <line x1="206" y1="664" x2="220" y2="664" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="668" x2="216" y2="660" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="664" r="3.2" fill="#34d399"/>
+  <path d="M 220 664 L 278 664 L 278 465 L 297 465" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="150" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="165" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe00_tx_credit[8]</text>
+  <line x1="1100" y1="161" x2="1114" y2="161" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="165" x2="1110" y2="157" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="161" r="3.2" fill="#34d399"/>
+  <path d="M 515 335 L 1082 335 L 1082 161 L 1096 161" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="184" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="1122" y="199" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe00_rx_valid</text>
+  <line x1="1100" y1="195" x2="1114" y2="195" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="1100" cy="195" r="3.2" fill="#c084fc"/>
+  <path d="M 515 349 L 1074 349 L 1074 195 L 1096 195" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="217" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="232" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe00_rx_vc</text>
+  <line x1="1100" y1="228" x2="1114" y2="228" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="228" r="3.2" fill="#34d399"/>
+  <path d="M 515 363 L 1066 363 L 1066 228 L 1096 228" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="250" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="265" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe00_rx_data[8]</text>
+  <line x1="1100" y1="261" x2="1114" y2="261" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="265" x2="1110" y2="257" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="261" r="3.2" fill="#34d399"/>
+  <path d="M 515 377 L 1058 377 L 1058 261 L 1096 261" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="284" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="299" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe10_tx_credit[8]</text>
+  <line x1="1100" y1="295" x2="1114" y2="295" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="299" x2="1110" y2="291" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="295" r="3.2" fill="#34d399"/>
+  <path d="M 780 394 L 1050 394 L 1050 295 L 1096 295" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="317" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="1122" y="332" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe10_rx_valid</text>
+  <line x1="1100" y1="328" x2="1114" y2="328" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="1100" cy="328" r="3.2" fill="#c084fc"/>
+  <path d="M 780 408 L 1042 408 L 1042 328 L 1096 328" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="350" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="365" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe10_rx_vc</text>
+  <line x1="1100" y1="361" x2="1114" y2="361" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="361" r="3.2" fill="#34d399"/>
+  <path d="M 780 422 L 1082 422 L 1082 361 L 1096 361" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="384" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="399" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe10_rx_data[8]</text>
+  <line x1="1100" y1="395" x2="1114" y2="395" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="399" x2="1110" y2="391" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="395" r="3.2" fill="#34d399"/>
+  <path d="M 780 436 L 1074 436 L 1074 395 L 1096 395" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="417" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="432" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe01_tx_credit[8]</text>
+  <line x1="1100" y1="428" x2="1114" y2="428" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="432" x2="1110" y2="424" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="428" r="3.2" fill="#34d399"/>
+  <path d="M 1045 394 L 1066 394 L 1066 428 L 1096 428" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="451" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="1122" y="466" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe01_rx_valid</text>
+  <line x1="1100" y1="462" x2="1114" y2="462" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="1100" cy="462" r="3.2" fill="#c084fc"/>
+  <path d="M 1045 408 L 1058 408 L 1058 462 L 1096 462" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="484" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="499" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe01_rx_vc</text>
+  <line x1="1100" y1="495" x2="1114" y2="495" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="495" r="3.2" fill="#34d399"/>
+  <path d="M 1045 422 L 1050 422 L 1050 495 L 1096 495" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="517" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="532" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe01_rx_data[8]</text>
+  <line x1="1100" y1="528" x2="1114" y2="528" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="532" x2="1110" y2="524" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="528" r="3.2" fill="#34d399"/>
+  <path d="M 1045 436 L 1042 436 L 1042 528 L 1096 528" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="551" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="566" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe11_tx_credit[8]</text>
+  <line x1="1100" y1="562" x2="1114" y2="562" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="566" x2="1110" y2="558" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="562" r="3.2" fill="#34d399"/>
+  <path d="M 515 453 L 1082 453 L 1082 562 L 1096 562" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="584" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="1122" y="599" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe11_rx_valid</text>
+  <line x1="1100" y1="595" x2="1114" y2="595" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="1100" cy="595" r="3.2" fill="#c084fc"/>
+  <path d="M 515 467 L 1074 467 L 1074 595 L 1096 595" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="617" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="632" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe11_rx_vc</text>
+  <line x1="1100" y1="628" x2="1114" y2="628" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="628" r="3.2" fill="#34d399"/>
+  <path d="M 515 481 L 1066 481 L 1066 628 L 1096 628" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="651" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="666" fill="#e2e8f0" font-size="10.5" font-weight="bold">pe11_rx_data[8]</text>
+  <line x1="1100" y1="662" x2="1114" y2="662" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="666" x2="1110" y2="658" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="662" r="3.2" fill="#34d399"/>
+  <path d="M 515 495 L 1058 495 L 1058 662 L 1096 662" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="300" y="305" width="215" height="96" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="300" y="305" width="215" height="24" rx="7" fill="#38bdf8" fill-opacity="0.18"/>
+  <text x="407" y="321" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">u_router_00</text>
+  <text x="407" y="347" fill="#f8fafc" font-size="11.5" text-anchor="middle">noc_router</text>
+  <text x="407" y="366" fill="#94a3b8" font-size="10" text-anchor="middle">42 ports bound</text>
+  <text x="407" y="383" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, local_in_valid</text>
+  <rect x="300" y="423" width="215" height="96" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="300" y="423" width="215" height="24" rx="7" fill="#38bdf8" fill-opacity="0.18"/>
+  <text x="407" y="439" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">u_router_11</text>
+  <text x="407" y="465" fill="#f8fafc" font-size="11.5" text-anchor="middle">noc_router</text>
+  <text x="407" y="484" fill="#94a3b8" font-size="10" text-anchor="middle">42 ports bound</text>
+  <text x="407" y="501" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, local_in_valid</text>
+  <rect x="565" y="364" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="364" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="380" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_router_10</text>
+  <text x="672" y="406" fill="#f8fafc" font-size="11.5" text-anchor="middle">noc_router</text>
+  <text x="672" y="425" fill="#94a3b8" font-size="10" text-anchor="middle">42 ports bound</text>
+  <text x="672" y="442" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, local_in_valid</text>
+  <rect x="830" y="364" width="215" height="96" rx="7" fill="#161224" stroke="#c084fc" stroke-width="1.8"/>
+  <rect x="830" y="364" width="215" height="24" rx="7" fill="#c084fc" fill-opacity="0.18"/>
+  <text x="937" y="380" fill="#c084fc" font-size="12" font-weight="bold" text-anchor="middle">u_router_01</text>
+  <text x="937" y="406" fill="#f8fafc" font-size="11.5" text-anchor="middle">noc_router</text>
+  <text x="937" y="425" fill="#94a3b8" font-size="10" text-anchor="middle">42 ports bound</text>
+  <text x="937" y="442" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, local_in_valid</text>
+  <rect x="28" y="734" width="1264" height="32" rx="5" fill="#111a2e" stroke="#1e293b"/>
+  <line x1="48" y1="750" x2="72" y2="750" stroke="#fbbf24" stroke-width="3"/>
+  <text x="80" y="754" fill="#cbd5e1" font-size="11">Clock / Reset</text>
+  <line x1="268" y1="750" x2="292" y2="750" stroke="#38bdf8" stroke-width="3"/>
+  <text x="300" y="754" fill="#cbd5e1" font-size="11">Host Bus (APB/AXI)</text>
+  <line x1="488" y1="750" x2="512" y2="750" stroke="#34d399" stroke-width="3"/>
+  <text x="520" y="754" fill="#cbd5e1" font-size="11">Datapath / PHY I/O</text>
+  <line x1="708" y1="750" x2="732" y2="750" stroke="#c084fc" stroke-width="3"/>
+  <text x="740" y="754" fill="#cbd5e1" font-size="11">Interrupt / Status</text>
+  <text x="1272" y="754" fill="#64748b" font-size="11" text-anchor="end">SkyWater 130nm ASIC Schematic Flow</text>
+</svg>
